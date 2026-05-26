@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Screen recording and video files
+*.mov
+*.mp4
+*.m4v
+*.avi
+*.flv
+*.wmv
+*.webm
+
+# QuickTime temp files
+*.qtpxcomposition
+
+# Project-level temp files
+*.tmp
+*.temp
